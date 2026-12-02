@@ -1,12 +1,64 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:986DFF,100:D4FF5C&height=190&section=header&text=Vitor%20Ferreira&fontColor=07070B&fontSize=52&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Back-end%20focused&descAlignY=56&descSize=18" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=986DFF&width=500&lines=Hey%2C+I'm+Vitor+Ferreira!;Full+Stack+Developer;Building+things+for+the+web.)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://www.linkedin.com/in/vitorferreira9-dev"><img src="https://img.shields.io/badge/LinkedIn-07070B?style=for-the-badge&logo=linkedin&logoColor=986DFF"/></a>
+  <a href="https://github.com/vitorferreira9/portfolio"><img src="https://img.shields.io/badge/Portfolio-07070B?style=for-the-badge&logo=react&logoColor=D4FF5C"/></a>
+  <a href="https://discord.com/users/SEU_ID"><img src="https://img.shields.io/badge/vytuvlr-07070B?style=for-the-badge&logo=discord&logoColor=986DFF"/></a>
+</p>
 
-Full Stack Developer focused on back-end development, scalable APIs and modern web applications.
+```console
+$ npx build vitor
+  agent/layout  ✓ framing: back-end first, full stack when needed
+  agent/copy    ✓ writing: REST APIs, auth, databases & the panels that talk to them
+  agent/motion  ✓ shipping: Node.js · TypeScript · React · Next.js · PostgreSQL
+  ─────────────────────────────────────────────────────────────
+  ✓ built in Recife, BR — exploring architecture, testing & DevOps
+```
 
-Currently exploring software architecture, automated testing and DevOps.
+### ⚡ Stack
 
-[![Discord](https://img.shields.io/badge/-vytuvlr-986DFF?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/SEU_ID)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,python,react,nextjs,tailwind,postgres,mongodb,docker,git&perline=12&theme=dark"/>
+</p>
 
-<code>Languages & Technologies</code>
+### 🧩 Featured builds
 
-[![Skills](https://skillicons.dev/icons?i=ts,js,nodejs,express,python,react,nextjs,tailwind,postgres,mongodb,docker,git&perline=6)](https://skillicons.dev)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/vitorferreira9/backend-technical-call-system"><b>Technical Call System</b></a><br/>
+<sub>Ticket system: role-based auth API + Next.js dashboard.</sub><br/><br/>
+<img src="https://img.shields.io/badge/TypeScript-07070B?style=flat-square&logo=typescript&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/Express-07070B?style=flat-square&logo=express&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/Supabase-07070B?style=flat-square&logo=supabase&logoColor=D4FF5C"/>
+<img src="https://img.shields.io/badge/Next.js-07070B?style=flat-square&logo=nextdotjs&logoColor=D4FF5C"/>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vitorferreira9/user-management-api"><b>User Management API</b></a><br/>
+<sub>REST API: register, login, password reset, account deletion.</sub><br/><br/>
+<img src="https://img.shields.io/badge/Node.js-07070B?style=flat-square&logo=nodedotjs&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/MongoDB-07070B?style=flat-square&logo=mongodb&logoColor=D4FF5C"/>
+<img src="https://img.shields.io/badge/JWT-07070B?style=flat-square&logo=jsonwebtokens&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/Swagger-07070B?style=flat-square&logo=swagger&logoColor=D4FF5C"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/vitorferreira9/marketx-releases"><b>MarketX</b></a><br/>
+<sub>Minecraft marketplace plugin: player shops, global shop, item trades.</sub><br/><br/>
+<img src="https://img.shields.io/badge/Java-07070B?style=flat-square&logo=openjdk&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/Paper%2FSpigot-07070B?style=flat-square&logo=minecraft&logoColor=D4FF5C"/>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vitorferreira9/portfolio"><b>Interactive Portfolio</b></a><br/>
+<sub>Portfolio that builds itself on scroll, with a 3D exploded view in pure CSS.</sub><br/><br/>
+<img src="https://img.shields.io/badge/React-07070B?style=flat-square&logo=react&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/GSAP-07070B?style=flat-square&logo=greensock&logoColor=D4FF5C"/>
+<img src="https://img.shields.io/badge/Tailwind-07070B?style=flat-square&logo=tailwindcss&logoColor=986DFF"/>
+</td>
+</tr>
+</table>
+
+<img src="https://raw.githubusercontent.com/vitorferreira9/vitorferreira9/output/snake.svg" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4FF5C,100:986DFF&height=110&section=footer" width="100%"/>
