@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vitorferreira9-dev"><img src="https://img.shields.io/badge/LinkedIn-07070B?style=for-the-badge&logo=linkedin&logoColor=986DFF"/></a>
   <a href="https://github.com/vitorferreira9/portfolio"><img src="https://img.shields.io/badge/Portfolio-07070B?style=for-the-badge&logo=react&logoColor=D4FF5C"/></a>
-  <a href="https://discord.com/users/SEU_ID"><img src="https://img.shields.io/badge/vytuvlr-07070B?style=for-the-badge&logo=discord&logoColor=986DFF"/></a>
+  <a href="https://discord.com/users/403322685289136138"><img src="https://img.shields.io/badge/vytuvlr-07070B?style=for-the-badge&logo=discord&logoColor=986DFF"/></a>
 </p>
 
 ```console
