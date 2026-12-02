@@ -15,6 +15,12 @@ $ npx build vitor
   ✓ built in Recife, BR — exploring architecture, testing & DevOps
 ```
 
+<p align="center">
+  <a href="https://discord.com/users/403322685289136138">
+    <img src="https://lanyard.cnrad.dev/api/403322685289136138?theme=dark&bg=07070B&borderRadius=12px&animated=true&idleMessage=Building%20APIs" alt="Discord presence"/>
+  </a>
+</p>
+
 ### ⚡ Stack
 
 <p align="center">
