@@ -6,6 +6,12 @@
   <a href="https://discord.com/users/403322685289136138"><img src="https://img.shields.io/badge/vytuvlr-07070B?style=for-the-badge&logo=discord&logoColor=986DFF"/></a>
 </p>
 
+<p align="center">
+  <a href="https://discord.com/users/403322685289136138">
+    <img src="https://lanyard.cnrad.dev/api/403322685289136138?theme=dark&bg=07070B&borderRadius=10px&animated=true&hideActivity=whenNotUsed" width="280" alt="Discord presence"/>
+  </a>
+</p>
+
 ```console
 $ npx build vitor
   agent/layout  ✓ framing: back-end first, full stack when needed
@@ -14,12 +20,6 @@ $ npx build vitor
   ─────────────────────────────────────────────────────────────
   ✓ built in Recife, BR — exploring architecture, testing & DevOps
 ```
-
-<p align="right">
-  <a href="https://discord.com/users/403322685289136138">
-    <img src="https://lanyard.cnrad.dev/api/403322685289136138?theme=dark&bg=07070B&borderRadius=10px&animated=true&hideActivity=whenNotUsed" width="280" alt="Discord presence"/>
-  </a>
-</p>
 
 ### ⚡ Stack
 
