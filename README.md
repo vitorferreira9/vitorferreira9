@@ -24,7 +24,9 @@ $ npx build vitor
 ### ⚡ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,python,react,nextjs,vite,tailwind,postgres,mongodb,docker,git&perline=13&theme=dark"/><img src="assets/tanstack.svg" alt="TanStack"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,python,react,nextjs&theme=dark"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vite,tailwind,postgres,mongodb,docker,git&theme=dark"/><img src="assets/tanstack.svg" alt="TanStack"/>
 </p>
 
 ### 🧩 Featured builds
