@@ -63,6 +63,22 @@ $ npx build vitor
 <img src="https://img.shields.io/badge/Tailwind-07070B?style=flat-square&logo=tailwindcss&logoColor=986DFF"/>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/vitorferreira9/discord-bot-base"><b>Discord Bot Base</b></a><br/>
+<sub>Discord bot template: single or multi-instance via .env, optional MongoDB.</sub><br/><br/>
+<img src="https://img.shields.io/badge/TypeScript-07070B?style=flat-square&logo=typescript&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/discord.js-07070B?style=flat-square&logo=discord&logoColor=D4FF5C"/>
+<img src="https://img.shields.io/badge/MongoDB-07070B?style=flat-square&logo=mongodb&logoColor=986DFF"/>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/vitorferreira9/simple-fastify-server"><b>Simple Fastify Server</b></a><br/>
+<sub>Minimal Fastify + TypeScript base to start building APIs fast.</sub><br/><br/>
+<img src="https://img.shields.io/badge/Fastify-07070B?style=flat-square&logo=fastify&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/TypeScript-07070B?style=flat-square&logo=typescript&logoColor=D4FF5C"/>
+<img src="https://img.shields.io/badge/Zod-07070B?style=flat-square&logo=zod&logoColor=986DFF"/>
+</td>
+</tr>
 </table>
 
 <img src="https://raw.githubusercontent.com/vitorferreira9/vitorferreira9/output/snake.svg" width="100%"/>
