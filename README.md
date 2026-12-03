@@ -34,8 +34,8 @@ $ npx build vitor
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/vitorferreira9/backend-technical-call-system"><b>Technical Call System</b></a> · <a href="https://technical-call-system.vercel.app"><sub>🔗 Live</sub></a><br/>
-<sub>Ticket system: role-based auth <a href="https://github.com/vitorferreira9/backend-technical-call-system">API</a> + Next.js <a href="https://github.com/vitorferreira9/frontend-technical-call-system">dashboard</a>.</sub><br/><br/>
+<a href="https://github.com/vitorferreira9/technical-call-system-api"><b>Technical Call System</b></a> · <a href="https://technical-call-system.vercel.app"><sub>🔗 Live</sub></a><br/>
+<sub>Ticket system: role-based auth <a href="https://github.com/vitorferreira9/technical-call-system-api">API</a> + Next.js <a href="https://github.com/vitorferreira9/technical-call-system-web">dashboard</a>.</sub><br/><br/>
 <img src="https://img.shields.io/badge/TypeScript-07070B?style=flat-square&logo=typescript&logoColor=986DFF"/>
 <img src="https://img.shields.io/badge/Express-07070B?style=flat-square&logo=express&logoColor=986DFF"/>
 <img src="https://img.shields.io/badge/Supabase-07070B?style=flat-square&logo=supabase&logoColor=D4FF5C"/>
