@@ -42,12 +42,12 @@ $ npx build vitor
 <img src="https://img.shields.io/badge/Next.js-07070B?style=flat-square&logo=nextdotjs&logoColor=D4FF5C"/>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/vitorferreira9/user-management-api"><b>User Management API</b></a><br/>
-<sub>REST API: register, login, password reset, account deletion.</sub><br/><br/>
-<img src="https://img.shields.io/badge/Node.js-07070B?style=flat-square&logo=nodedotjs&logoColor=986DFF"/>
-<img src="https://img.shields.io/badge/MongoDB-07070B?style=flat-square&logo=mongodb&logoColor=D4FF5C"/>
-<img src="https://img.shields.io/badge/JWT-07070B?style=flat-square&logo=jsonwebtokens&logoColor=986DFF"/>
-<img src="https://img.shields.io/badge/Swagger-07070B?style=flat-square&logo=swagger&logoColor=D4FF5C"/>
+<a href="https://github.com/vitorferreira9/Muteify"><b>Muteify</b></a> · <a href="https://github.com/vitorferreira9/Muteify/releases/latest"><sub>📥 APK</sub></a><br/>
+<sub>Android music app: imports Spotify playlists, plays via YouTube, synced lyrics.</sub><br/><br/>
+<img src="https://img.shields.io/badge/Kotlin-07070B?style=flat-square&logo=kotlin&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/Jetpack%20Compose-07070B?style=flat-square&logo=jetpackcompose&logoColor=D4FF5C"/>
+<img src="https://img.shields.io/badge/Room-07070B?style=flat-square&logo=sqlite&logoColor=986DFF"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-07070B?style=flat-square&logo=githubactions&logoColor=D4FF5C"/>
 </td>
 </tr>
 <tr>
